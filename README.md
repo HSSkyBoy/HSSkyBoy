@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="https://count.getloli.com/get/@HSSkyBoy.github.readme?theme=minecraft" alt="Profile counter" height="160" />
+  <img src="https://count.getloli.com/get/@Nk-Be.github.readme?theme=minecraft" alt="Profile counter" height="160" />
 </p>
 
 <p align="center">
   <a href="https://t.me/nikobe918">
     <img src="https://img.shields.io/badge/Telegram-@nikobe918-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://github.com/HSSkyBoy">
-    <img src="https://img.shields.io/badge/GitHub-HSSkyBoy-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <a href="https://github.com/Nk-Be">
+    <img src="https://img.shields.io/badge/GitHub-Nk-Be-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://space.bilibili.com/610722152">
     <img src="https://img.shields.io/badge/BiliBili-NkBe-00A1D6?style=for-the-badge&logo=bilibili" alt="BiliBili" />
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Nk-Be&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ## About Me
 
-Hi, I'm **HSSkyBoy** — also known as **NkBe**.
+Hi, I'm **** — also known as **NkBe**.
 
 I'm a student developer focused on Android reverse engineering, runtime injection frameworks, client-side feature enhancement, and Minecraft modding. I care less about surface-level features and more about understanding the underlying mechanics — turning "it works" into "it's stable, maintainable, and built to last" (穩定、可維護、可延續).
 
@@ -51,7 +51,7 @@ I'm a student developer focused on Android reverse engineering, runtime injectio
   <img src="https://img.shields.io/badge/NeoForge-FF7139?style=flat&logo=firefoxbrowser&logoColor=white" alt="NeoForge" />
 </p>
 
-![[Top Langs]](https://github-readme-stats.shion.dev/api/top-langs/?username=HSSkyBoy&layout=compact&exclude_repo=GTA4.CHS,NoCoolCoffee)
+![[Top Langs]](https://github-readme-stats.shion.dev/api/top-langs/?username=Nk-Be&layout=compact&exclude_repo=GTA4.CHS,NoCoolCoffee)
 
 ---
 
@@ -74,7 +74,7 @@ I'm a student developer focused on Android reverse engineering, runtime injectio
 
 ### 📱 Android Client Enhancement
 
-**[NiagramX](https://github.com/HSSkyBoy/NiagramX)** — A Telegram Android fork focused on stability and deeper client-side customization.
+**[NiagramX](https://github.com/Nk-Be/NiagramX)** — A Telegram Android fork focused on stability and deeper client-side customization.
 - Ongoing crash diagnostics and architectural fixes, including `WindowInsets` API-level mismatches and drawable re-entry issues
 - Prompt engineering and hardening of an in-app LLM translation module (`LLMTranslator.kt`)
 - Focused on turning community-driven features into stable, maintainable client behavior
@@ -96,7 +96,7 @@ I'm a student developer focused on Android reverse engineering, runtime injectio
 
 `Minecraft` `Fabric` `Low-Level Adaptation` `Cross-Version Compatibility`
 
-**[PetPhraseX](https://github.com/HSSkyBoy/PetPhraseX)** — A lightweight Minecraft mod for customizable chat "pet phrases" (口癖).
+**[PetPhraseX](https://github.com/Nk-Be/PetPhraseX)** — A lightweight Minecraft mod for customizable chat "pet phrases" (口癖).
 - Supports custom prefixes, suffixes, and randomized expression effects
 - Designed to stay lightweight while remaining compatible across major mod loaders
 
@@ -114,7 +114,7 @@ I'm a student developer focused on Android reverse engineering, runtime injectio
 ## Contact
 
 - Telegram: [@nikobe918](https://t.me/nikobe918)
-- GitHub: [@HSSkyBoy](https://github.com/HSSkyBoy)
+- GitHub: [@Nk-Be](https://github.com/Nk-Be)
 - BiliBili: [@NkBe](https://space.bilibili.com/610722152)
 - Email: [nikobe918@outlook](nikobe918@outlook.com)
 
