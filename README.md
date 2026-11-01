@@ -29,7 +29,7 @@
 
 ## About Me
 
-Hi, I'm **** — also known as **NkBe**.
+Hi, I'm **HSSkyBoy** — also known as **NkBe**.
 
 I'm a student developer focused on Android reverse engineering, runtime injection frameworks, client-side feature enhancement, and Minecraft modding. I care less about surface-level features and more about understanding the underlying mechanics — turning "it works" into "it's stable, maintainable, and built to last" (穩定、可維護、可延續).
 
