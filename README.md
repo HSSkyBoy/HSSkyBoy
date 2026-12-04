@@ -18,9 +18,9 @@
         <img src="https://img.shields.io/badge/Android_RE-x?style=for-the-badge&logo=android&logoColor=white&color=3DDC84" alt="Android RE" />
         <img src="https://img.shields.io/badge/Kotlin-x?style=for-the-badge&logo=kotlin&logoColor=white&color=7F52FF" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Java-x?style=for-the-badge&logo=openjdk&logoColor=white&color=ED8B00" alt="Java" />
-        <img src="https://img.shields.io/badge/C%2B%2B%20%2F%20Zygisk-x?style=for-the-badge&logo=cplusplus&logoColor=white&color=00599C" alt="C++ / Zygisk" />
+        <img src="https://img.shields.io/badge/C%2B%2B-x?style=for-the-badge&logo=cplusplus&logoColor=white&color=00599C" alt="C++ / Zygisk" />
         <img src="https://img.shields.io/badge/KernelSU-x?style=for-the-badge&logo=linux&logoColor=white&color=D97706" alt="KernelSU" />
-        <img src="https://img.shields.io/badge/MC_Modding-x?style=for-the-badge&logo=curseforge&logoColor=white&color=F16436" alt="Minecraft Modding" />
+        <img src="https://img.shields.io/badge/MC_Modder-x?style=for-the-badge&logo=curseforge&logoColor=white&color=F16436" alt="Minecraft Modding" />
       </p>
     </td>
   </tr>
@@ -28,7 +28,7 @@
     <tr>
       <td colspan="3" align="center">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&theme=dark&hide_border=true&bg_color=00000000" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&theme=pink&hide_border=true&bg_color=00000000" />
           <img width="100%" src="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
         </picture>
       </td>
