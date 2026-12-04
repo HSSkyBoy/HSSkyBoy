@@ -1,0 +1,50 @@
+name: Update Profile
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # UTC 18:00 (UTC+8 02:00)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            output/github-contribution-grid-snake.svg
+            output/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Update blog posts from nkbe.top
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://www.nkbe.top/rss.xml"
+          max_post_count: 3
+          template: '          <li><a href="$url">$title</a> ($date)</li>$newline'
+          date_format: "UTC:yyyy-mm-dd"
+          enable_keepalive: "false"
+          skip_commit: "true"
+
+      - name: Commit updated profile assets
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update contribution snake and blog posts"
+          file_pattern: "output/*.svg README.md"
+          disable_globbing: true
