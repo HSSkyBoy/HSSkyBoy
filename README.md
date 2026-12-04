@@ -28,14 +28,14 @@
     <tr>
       <td colspan="3" align="center">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=dark&hide_border=true&bg_color=00000000" />
-          <img width="100%" src="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&theme=dark&hide_border=true&bg_color=00000000" />
+          <img width="100%" src="https://github-readme-stats-one-bice.vercel.app/api?username=HSSkyBoy&show_icons=true&include_all_commits=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
         </picture>
       </td>
       <td colspan="3" align="center">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=HSSkyBoy&layout=compact&exclude_repo=GTA4.CHS,NoCoolCoffee&theme=dark&hide_border=true&bg_color=00000000" />
-          <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=HSSkyBoy&layout=compact&exclude_repo=GTA4.CHS,NoCoolCoffee&hide_border=true&bg_color=00000000" alt="Top Languages" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=HSSkyBoy&layout=compact&exclude_repo=GTA4.CHS%2CNoCoolCoffee&theme=dark&hide_border=true&bg_color=00000000" />
+          <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=HSSkyBoy&layout=compact&exclude_repo=GTA4.CHS%2CNoCoolCoffee&hide_border=true&bg_color=00000000" alt="Top Languages" />
         </picture>
       </td>
     </tr>
